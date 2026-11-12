@@ -202,6 +202,19 @@
 .slide.accent .hubchip{border-color:#fff;color:#fff}
 .hubchip:hover{background:var(--accent);color:#fff}
 @media (max-width:760px){.hubchip{margin:6px 0 0;white-space:normal}}
+
+/* "Around the world" stat strip (international context, Nov 2026) */
+.globe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 16px;max-width:980px}
+.globe .glbl{grid-column:1/-1;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.globe .g{border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:0}
+.globe .g b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(22px,min(2.4vw,4vh),34px);line-height:1.05;color:var(--accent)}
+.globe .g span{display:block;margin-top:4px;font-size:clamp(12px,1.05vw,14px);line-height:1.35;color:var(--body)}
+.ink .globe .g b{color:#FF4A4A}.ink .globe .g span{color:#D9D5CC}.ink .globe .glbl{color:#B9B4A9}
+@media (max-height:820px){.globe .g{padding:7px 10px}.globe .g span{font-size:12px}}
+@media (max-width:760px){.globe{grid-template-columns:1fr}}
+.slide:has(.globe) .vs .art{max-height:min(130px,14vh)}.slide:has(.globe) .vs{margin-top:0}
+@media (max-height:940px){.slide:has(.globe) .vs .art{display:none}}
+@media (max-height:820px){.slide:has(.globe) .duo{margin:6px 0 10px}.slide:has(.globe) .duo .box{padding:10px 16px}.slide:has(.globe) .duo svg{display:none}.slide:has(.globe) h2{margin-bottom:8px}}
 </style>
 </head>
 <body>
@@ -267,10 +280,11 @@
       <h2 class="reveal">Independent work is already how half your generation earns.</h2>
       <div class="duo">
         <div class="box reveal"><svg class="art wide" viewBox="0 0 300 200" aria-hidden="true"><ellipse class="soft" cx="150" cy="160" rx="80" ry="18"/><ellipse class="soft" cx="150" cy="140" rx="80" ry="18"/><ellipse class="soft" cx="150" cy="120" rx="80" ry="18"/><ellipse class="red" cx="150" cy="100" rx="80" ry="18"/><ellipse class="fill" cx="150" cy="96" rx="80" ry="18" stroke="var(--line)"/><polyline class="redline draw" points="40,70 90,50 130,60 180,30 230,40 270,20"/></svg>
-          <p class="stat" style="font-size:clamp(40px,6vw,88px)">52%<small>of Gen Z professionals did freelance work in 2023 (Upwork, Freelance Forward, December 2023)</small></p></div>
+          <p class="stat" style="font-size:clamp(40px,6vw,88px)">53%<small>of skilled Gen Z workers in the US already freelance (Upwork, Future Workforce Index, April 2025)</small></p></div>
         <div class="box reveal"><svg class="art wide" viewBox="0 0 300 200" aria-hidden="true"><rect class="fill" x="40" y="30" width="220" height="160" rx="10" stroke="var(--line)"/><rect class="soft" x="40" y="30" width="220" height="36" rx="10"/><g class="muted"><rect x="60" y="84" width="30" height="24" rx="4"/><rect x="100" y="84" width="30" height="24" rx="4"/><rect x="140" y="84" width="30" height="24" rx="4"/><rect x="180" y="84" width="30" height="24" rx="4"/><rect x="220" y="84" width="24" height="24" rx="4"/><rect x="60" y="120" width="30" height="24" rx="4"/><rect x="100" y="120" width="30" height="24" rx="4"/><rect x="180" y="120" width="30" height="24" rx="4"/><rect x="220" y="120" width="24" height="24" rx="4"/><rect x="60" y="156" width="30" height="24" rx="4"/><rect x="100" y="156" width="30" height="24" rx="4"/></g><rect class="red" x="140" y="120" width="30" height="24" rx="4"/><path class="redline draw" d="M146 132 l7 7 l12 -14"/></svg>
           <p class="stat" style="font-size:clamp(40px,6vw,88px)">6<small style="display:inline;font-size:.4em">wks</small><small>is the fixed cycle Basecamp uses to ship real software. Fix the time, flex the scope. (Shape Up, free online)</small></p></div>
       </div>
+      <div class="globe reveal"><span class="glbl">Around the world · World Bank 2023; Oxford Careers Service</span><div class="g"><b>154–435M</b><span>online gig workers worldwide: up to 12.5% of the global labor force</span></div><div class="g"><b>186</b><span>countries where gig workers and clients meet, on 545 platforms</span></div><div class="g"><b>1 in 3</b><span>UK creative-industry roles is freelance, about double the UK average</span></div></div>
       <div class="ask reveal">Ask the room</div>
       <p class="lead reveal" style="margin:0">What is the smallest version of your idea that someone else could use tomorrow?</p>
     </div>
@@ -344,6 +358,42 @@
 </section>
 
 <!-- 9 Toggle -->
+<!-- 8b Freelancing, for real (Oxford Careers Service) -->
+<section class="slide ink">
+  <div class="eyebrow reveal">0:21 · Freelancing, for real <a class="hubchip" href="https://www.youtube.com/watch?v=sL_KKYa7db8" target="_blank" rel="noopener noreferrer">Watch → Oxford Careers: About Creative Freelancing (1 min)</a></div>
+  <h2 class="reveal">Freelancing is normal. It is also a business.</h2>
+  <div class="trio">
+    <div class="tcard reveal"><span class="stepno">01</span><b>Project to project</b><p>You are self-employed and paid to deliver one piece of work for a client. When the brief ends, you line up the next one, often with a new team.</p></div>
+    <div class="tcard reveal"><span class="stepno">02</span><b>The business side</b><p>Budgeting, invoicing, your own taxes, sometimes insurance and equipment. Expect quiet periods and fewer protections, like no sick pay.</p></div>
+    <div class="tcard reveal"><span class="stepno">03</span><b>The real upside</b><p>Flexibility, variety and a career shaped around work you care about. In creative fields it is a common way in, not a fallback.</p></div>
+  </div>
+  <div class="globe reveal" style="margin-top:18px"><span class="glbl">The scale of it · Upwork 2025; World Bank 2023</span><div class="g"><b>28%</b><span>of US skilled knowledge workers work independently: 20M+ people</span></div><div class="g"><b>$1.5T</b><span>earned by US independent knowledge workers in 2024</span></div><div class="g"><b>40%</b><span>of traffic to online gig platforms comes from low- and middle-income countries</span></div></div>
+  <div class="ask reveal">Ask the room</div>
+  <p class="lead reveal" style="margin:0">Which part of the business side would trip you up first: pricing, invoicing, taxes or the quiet months?</p>
+</section>
+
+<!-- 8c Find the first client (Oxford Saïd networking tips) -->
+<section class="slide">
+  <div class="eyebrow reveal">0:23 · Find the first client <a class="hubchip" href="https://www.youtube.com/watch?v=6XqwGSKnvcQ" target="_blank" rel="noopener noreferrer">Watch → Oxford Saïd: Networking and positioning (8 min)</a></div>
+  <h2 class="reveal">Your next client is one conversation away.</h2>
+  <div class="cols two">
+    <div class="seq">
+      <div class="step reveal"><div class="n">1</div><div><b>Trade stories, not questions.</b> Get them talking, then share yours. Aim for a 50-50 conversation, not a list of 25 questions.</div></div>
+      <div class="step reveal"><div class="n">2</div><div><b>Aim for conversation two.</b> The goal of the first chat is a second one. Thank them, then line up a check-in a few months out.</div></div>
+      <div class="step reveal"><div class="n">3</div><div><b>Earn trust before you ask.</b> A referral is a high-trust favor. Asking too soon is the surest way not to get one.</div></div>
+      <div class="step reveal"><div class="n">4</div><div><b>Keep it warm, then activate.</b> Check in now and then. When an opening appears, ask: "Would you introduce me?"</div></div>
+      <div class="step reveal"><div class="n">5</div><div><b>Start in this room.</b> Practice on classmates first. Someone here already does what you want to do.</div></div>
+    </div>
+    <div>
+      <div class="duo" style="grid-template-columns:1fr;margin-top:0">
+        <div class="box reveal"><p class="stat" style="font-size:clamp(36px,min(5vw,8vh),64px)">40%<small style="display:inline;font-size:.4em"> vs 3%</small><small>of referred vs. cold applicants reached an interview (Ashby, 38M applications)</small></p></div>
+        <div class="box reveal"><p class="stat" style="font-size:clamp(36px,min(5vw,8vh),64px)">2×<small>the applications employers report since AI; one London job drew 700 in a day (Oxford Saïd)</small></p></div>
+      </div>
+      <p class="quiet reveal" style="margin-top:4px">Clients hire like recruiters: a warm introduction beats a cold pitch. More from Oxford Saïd: <a class="hubchip" href="https://www.youtube.com/watch?v=hPRwse-zVxI" target="_blank" rel="noopener noreferrer">Putting discovery into practice (5 min)</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="slide">
   <div class="eyebrow reveal">0:26 · The Illinois Tech map <a class="hubchip" href="https://elevate.iit.edu/channels/curriculum-based-pathways/" target="_blank" rel="noopener noreferrer">On the Hub → Career Pathway Courses</a></div>
   <h2 class="reveal">Five pathways. All of them start with a scoped project.</h2>
@@ -461,11 +511,13 @@ const NOTES = [
  "Open on the idea, not the agenda. Start small, ship something is the whole workshop. Then straight into the sixty-second idea.",
  "Have them write the idea on phones, 60 seconds. If they are stuck, 'the last thing that annoyed you' always works. Poll Q1 as they finish.",
  "Roadmap in 30 seconds. One idea, one scope, one date. Tell them the 0:33 activity cuts their idea down, so they should hold it loosely.",
- "52% of Gen Z professionals freelanced in 2023 is from Upwork's Freelance Forward (December 2023); say 'Upwork's survey'. The six-week cycle is Basecamp's Shape Up, free online. The point is: fix the time, flex the scope. Take two answers.",
+ "53% of skilled Gen Z workers already freelance is from Upwork's Future Workforce Index (April 2025, US). Then the world strip: the World Bank puts online gig workers at 154 to 435 million, up to one in eight workers on the planet; one in three UK creative roles is freelance (Oxford Careers Service). The six-week cycle is Basecamp's Shape Up: fix the time, flex the scope. Take two answers.",
  "Two minutes of silent drafting on the handout. One volunteer reads theirs; type it into the builder. Push for a date in sentence two.",
  "Take an idea from the room and cut it to a slice out loud on the next slide. Ask 'what is version two?' until only one thing is left.",
  "Click the tab for the majors in the room. Point out that every scope has a number and a date.",
  "Use the dropdown with a student's answer. For the gig route, say the IRS line plainly: net self-employment income of $400 or more goes on a tax return. For the campus route, name the incubators and accelerators on the Elevate portal and the Idea Shop.",
+ "Oxford Careers Service framing, about 90 seconds: freelancing is normal, project to project, and it is a business. Name the business side plainly: budgeting, invoicing, taxes, insurance, quiet months, no sick pay. Then the upside. Upwork: 28% of US skilled knowledge workers are independent, $1.5 trillion in 2024. Take one answer to the question.",
+ "Oxford Saïd's networking advice, applied to clients. Walk the five moves fast. The line to land: the goal of the first conversation is a second conversation; earn trust before asking for a referral. Ashby's data (38M applications): referred applicants reached interview 40% of the time vs 3% for cold applicants. The 2x and the 700-in-a-day London example are from an Oxford Saïd career coach. Point to the videos for anyone who wants more.",
  "Five pathways. Incubators and accelerators (on the Elevate portal) are the core for anyone with a venture idea; pathway courses for anyone who wants credit. Let the auto-advance run once, then tap the ones that fit the room.",
  "Ask the question on the slide. Name the Elevate pieces: hackathons and competitions count, AWS Jam, Forage, the venture elective.",
  "Start the 8-minute timer. Walk the room. Push for a Size number and a Publish date. At 8:00 start the 3-minute swap: what would you cut?",
