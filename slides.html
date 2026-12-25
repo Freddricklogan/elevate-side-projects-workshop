@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/viz.css">
 <style>
   html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--body)}
   .deck{position:relative;height:100vh;width:100vw}
@@ -292,6 +293,15 @@
   </div>
 </section>
 
+
+<!-- 4b Data story -->
+<section class="slide vz-slide">
+  <div class="eyebrow reveal">0:06 · By the numbers</div>
+  <h2 class="reveal">Fix the time. Flex the scope. Then count how many times you can ship.</h2>
+  <div class="vz reveal" data-viz="scope"></div>
+  <p class="vzfoot reveal"><b>How to read:</b> set your hours a week and your cycle length; the ring is a 16-week semester with a two-week cool-down after each ship. Switch to “The gig economy” for the market. <b>Sources:</b> Ryan Singer, <a href="https://basecamp.com/shapeup" target="_blank" rel="noopener">Shape Up</a> (Basecamp): six-week cycles, two-week cool-downs, small batches of one to two weeks. World Bank, <a href="https://thedocs.worldbank.org/en/doc/072814bbbb56aebd4db387154c3df3a5-0460012023/overview-english-working-without-boarders-online-gig-work" target="_blank" rel="noopener">Working Without Borders: The Promise and Peril of Online Gig Work</a> (2023): 154–435 million online gig workers, 4.4–12.5% of the global labor force; job-posting growth 2016–2020 on one large platform. The 16-week semester ring is illustrative.</p>
+</section>
+
 <!-- 5 Builder -->
 <section class="slide">
   <div class="eyebrow reveal">0:10 · The raw material</div>
@@ -506,12 +516,14 @@
 
 <script src="assets/config.js"></script>
 <script src="assets/site.js"></script>
+<script src="assets/viz.js"></script>
 <script>
 const NOTES = [
  "Open on the idea, not the agenda. Start small, ship something is the whole workshop. Then straight into the sixty-second idea.",
  "Have them write the idea on phones, 60 seconds. If they are stuck, 'the last thing that annoyed you' always works. Poll Q1 as they finish.",
  "Roadmap in 30 seconds. One idea, one scope, one date. Tell them the 0:33 activity cuts their idea down, so they should hold it loosely.",
  "53% of skilled Gen Z workers already freelance is from Upwork's Future Workforce Index (April 2025, US). Then the world strip: the World Bank puts online gig workers at 154 to 435 million, up to one in eight workers on the planet; one in three UK creative roles is freelance (Oxford Careers Service). The six-week cycle is Basecamp's Shape Up: fix the time, flex the scope. Take two answers.",
+ "Ninety seconds. Ask a student for their hours a week and drag the slider live; then set weeks to 6 and show the ring: build, ship, two-week cool-down, repeat. Two ships fit in a semester at six weeks. Push the weeks past 6 and read the warning: cut the scope, not the date. Then flip to The gig economy: 154 to 435 million online gig workers worldwide, and postings grew 130% in Sub-Saharan Africa against 14% in North America. Your first client may be in another time zone.",
  "Two minutes of silent drafting on the handout. One volunteer reads theirs; type it into the builder. Push for a date in sentence two.",
  "Take an idea from the room and cut it to a slice out loud on the next slide. Ask 'what is version two?' until only one thing is left.",
  "Click the tab for the majors in the room. Point out that every scope has a number and a date.",
